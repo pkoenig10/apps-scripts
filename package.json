@@ -2,8 +2,8 @@
   "type": "module",
   "devDependencies": {
     "@google/clasp": "^3.4.1",
-    "@types/google-apps-script": "^2.0.13",
-    "vite-plus": "^1.0.0"
+    "@types/google-apps-script": "^2.0.18",
+    "vite-plus": "^1.8.0"
   },
   "devEngines": {
     "packageManager": {
